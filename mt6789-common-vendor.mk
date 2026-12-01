@@ -535,7 +535,7 @@ PRODUCT_PACKAGES += \
     libvow_ap_test_nn \
     libvpu \
     libvpu5 \
-    libwifi-hal-mtk \
+    libwpa_client \
     libwpfa \
     libwvhidl \
     libwvdrmengine \

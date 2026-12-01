@@ -11779,7 +11779,7 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "libwifi-hal-mtk",
+    name: "libwpa_client",
     owner: "tecno",
     strip: {
         none: true,
@@ -11787,14 +11787,11 @@ cc_prebuilt_library_shared {
     target: {
         android_arm64: {
             srcs: [
-                "proprietary/vendor/lib64/libwifi-hal-mtk.so",
+                "proprietary/vendor/lib64/libwpa_client.so",
             ],
             shared_libs: [
-                "libbase",
                 "libcutils",
                 "liblog",
-                "libnl",
-                "libutils",
                 "libc++",
                 "libc",
                 "libm",
